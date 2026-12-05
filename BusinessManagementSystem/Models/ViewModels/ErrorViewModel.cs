@@ -1,4 +1,4 @@
-namespace BusinessManagementSystem.Models
+namespace BusinessManagementSystem.Models.ViewModels
 {
     public class ErrorViewModel
     {
