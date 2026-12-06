@@ -28,5 +28,7 @@ namespace BusinessManagementSystem.Models.Entities
         public bool IsActive { get; set; } = true;
 
         public ICollection<UserOrganization> UserOrganizations { get; set; } = new List<UserOrganization>();
+
+        public ICollection<Sale> Sales { get; set; } = new List<Sale>();
     }
 }

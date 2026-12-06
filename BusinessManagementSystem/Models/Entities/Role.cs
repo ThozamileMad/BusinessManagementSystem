@@ -1,7 +1,9 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using Microsoft.EntityFrameworkCore;
+using System.ComponentModel.DataAnnotations;
 
 namespace BusinessManagementSystem.Models.Entities
 {
+    [Index(nameof(Name), IsUnique = true)]
     public class Role
     {
         public int Id { get; set; }

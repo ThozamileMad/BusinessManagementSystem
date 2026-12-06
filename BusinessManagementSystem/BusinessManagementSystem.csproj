@@ -19,4 +19,9 @@
     </PackageReference>
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Models\ViewModels\Display\" />
+    <Folder Include="Models\ViewModels\Update\" />
+  </ItemGroup>
+
 </Project>

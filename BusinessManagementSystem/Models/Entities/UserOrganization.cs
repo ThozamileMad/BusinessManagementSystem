@@ -1,7 +1,9 @@
-﻿using System.ComponentModel.DataAnnotations.Schema;
+﻿using Microsoft.EntityFrameworkCore;
+using System.ComponentModel.DataAnnotations.Schema;
 
 namespace BusinessManagementSystem.Models.Entities
 {
+    [Index(nameof(UserId), nameof(BusinessId), IsUnique = true)]
     public class UserOrganization
     {
         public int Id { get; set; }

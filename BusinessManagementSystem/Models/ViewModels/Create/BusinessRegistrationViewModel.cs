@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace BusinessManagementSystem.Models.ViewModels
+namespace BusinessManagementSystem.Models.ViewModels.Create
 {
     public class BusinessRegistrationViewModel
     {
