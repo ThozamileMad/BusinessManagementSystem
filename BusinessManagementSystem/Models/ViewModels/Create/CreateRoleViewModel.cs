@@ -2,7 +2,7 @@
 
 namespace BusinessManagementSystem.Models.ViewModels.Create
 {
-    public class RoleViewModel
+    public class CreateRoleViewModel
     {
         [Required(ErrorMessage = "Role name is required.")]
         [StringLength(50, ErrorMessage = "Role name cannot exceed 50 characters.")]

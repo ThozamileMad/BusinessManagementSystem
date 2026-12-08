@@ -1,4 +1,5 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.AspNetCore.Mvc.Rendering;
+using Microsoft.EntityFrameworkCore;
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
@@ -27,6 +28,8 @@ namespace BusinessManagementSystem.Models.Entities
         [Required(ErrorMessage = "SKU is required")]
         [StringLength(100, ErrorMessage = "SKU cannot exceed 100 characters.")]
         public string SKU { get; set; }
+
+        public IEnumerable<SelectListItem> Categories { get; set; } = new List<SelectListItem>();
 
         [Required(ErrorMessage = "Purchase price is required")]
         [Column(TypeName = "decimal(18, 2)")]

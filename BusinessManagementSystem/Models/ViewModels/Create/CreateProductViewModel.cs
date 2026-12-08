@@ -3,7 +3,7 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace BusinessManagementSystem.Models.ViewModels.Create
 {
-    public class ProductViewModel
+    public class CreateProductViewModel
     {
         [Required(ErrorMessage = "Product name is required")]
         [StringLength(150, ErrorMessage = "Product name cannot exceed 150 characters.")]
