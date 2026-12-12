@@ -11,5 +11,6 @@
         public decimal SellingPrice { get; set; }
 
         public int QuantityInStock { get; set; }
+
     }
 }

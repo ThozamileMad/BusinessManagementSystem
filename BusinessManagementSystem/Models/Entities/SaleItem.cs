@@ -24,5 +24,6 @@ namespace BusinessManagementSystem.Models.Entities
 
         [Column(TypeName = "decimal(18, 2)")]
         public decimal SubTotal { get; set; }
+
     }
 }

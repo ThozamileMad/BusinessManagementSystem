@@ -1,9 +1,7 @@
-﻿using Microsoft.EntityFrameworkCore;
-using System.ComponentModel.DataAnnotations;
+﻿using System.ComponentModel.DataAnnotations;
 
 namespace BusinessManagementSystem.Models.Entities
 {
-    [Index(nameof(Email), IsUnique = true)]
     public class Business
     {
         public int Id { get; set; }
@@ -12,10 +10,9 @@ namespace BusinessManagementSystem.Models.Entities
         [StringLength(150, ErrorMessage = "Business name cannot exceed 150 characters.")]
         public string BusinessName { get; set; }
 
-        [Required(ErrorMessage = "Email is required")]
         [EmailAddress(ErrorMessage = "Invalid email address")]
         [StringLength(150, ErrorMessage = "Email cannot exceed 150 characters.")]
-        public string Email { get; set; }
+        public string? Email { get; set; }
 
         [Phone(ErrorMessage = "Invalid phone number")]
         [StringLength(20, ErrorMessage = "Phone number cannot exceed 20 characters.")]

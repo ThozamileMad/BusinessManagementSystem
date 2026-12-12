@@ -1,9 +1,8 @@
-﻿using BusinessManagementSystem.Models.Entities;
-using Microsoft.AspNetCore.Mvc.Rendering;
+﻿using Microsoft.AspNetCore.Mvc.Rendering;
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace BusinessManagementSystem.Models.ViewModels.Edit
+namespace BusinessManagementSystem.Models.ViewModels.Update
 {
     public class EditProductViewModel
     {
@@ -23,7 +22,7 @@ namespace BusinessManagementSystem.Models.ViewModels.Edit
 
         [Required(ErrorMessage = "SKU is required")]
         [StringLength(100, ErrorMessage = "SKU cannot exceed 100 characters.")]
-        public string SKU { get; set; };
+        public string SKU { get; set; }
 
         [Required(ErrorMessage = "Purchase price is required")]
         [Column(TypeName = "decimal(18, 2)")]

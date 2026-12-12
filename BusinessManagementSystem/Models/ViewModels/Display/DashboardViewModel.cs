@@ -6,12 +6,9 @@
 
         public int TotalSales { get; set; }
 
-        public int TotalRevenue { get; set; }
+        public int TotalLowStockProducts { get; set; }
 
-        public int LowStockProducts { get; set; }
-
-        public List<SaleSummaryViewModel> RecentSales { get; set; } = new List<SaleSummaryViewModel>();
-        public List<ProductSummaryViewModel> LowStockProductSummaries { get; set; } = new List<ProductSummaryViewModel>();
-
+        public int TotalEmployees { get; set; }
+        public List<RevenueOverviewViewModel> RevenueViewModels { get; set; } = new List<RevenueOverviewViewModel>();
     }
 }

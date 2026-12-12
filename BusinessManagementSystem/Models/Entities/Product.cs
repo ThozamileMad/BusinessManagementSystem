@@ -1,5 +1,4 @@
-﻿using Microsoft.AspNetCore.Mvc.Rendering;
-using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.EntityFrameworkCore;
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
@@ -29,8 +28,6 @@ namespace BusinessManagementSystem.Models.Entities
         [StringLength(100, ErrorMessage = "SKU cannot exceed 100 characters.")]
         public string SKU { get; set; }
 
-        public IEnumerable<SelectListItem> Categories { get; set; } = new List<SelectListItem>();
-
         [Required(ErrorMessage = "Purchase price is required")]
         [Column(TypeName = "decimal(18, 2)")]
         public decimal PurchasePrice { get; set; }
@@ -46,6 +43,8 @@ namespace BusinessManagementSystem.Models.Entities
         public DateTime CreatedAt { get; set; } = DateTime.Now;
 
         public bool IsActive { get; set; } = true;
+
+        public ICollection<SaleItem> SaleItems { get; set; } = new List<SaleItem>();
 
     }
 }
